@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FragmentExample</string>
+    <string name="animal_grid_title">Animal GridView</string>
+    <string name="animal_grid_subtitle">Tap an animal to see its name</string>
+    <string name="animal_image">Picture of an animal</string>
+    <string name="animal_selected">You tapped: %1$s</string>
+</resources>
